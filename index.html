@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Ya Marie Ndow, a web developer and data analyst and aspiring software developer based in Banjul, The Gambia.">
+  <meta name="theme-color" content="#1E2761">
+  <title>Ya Marie Ndow | Web Developer &amp; Data Analyst</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ============ NAVIGATION (pill) ============ -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="nav__logo"><span class="nav__mark" aria-hidden="true">Y</span>Ya Marie Ndow</a>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#background" class="nav__link">Background</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+          <li class="nav__menu-cta"><a href="#contact" class="btn btn--accent">Contact Me</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--accent nav__cta">Contact Me</a>
+        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+          aria-label="Open menu">
+          <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hello">Hello There!</p>
+          <h1 id="hero-title" class="hero__name">I&rsquo;m <mark>Ya Marie Ndow</mark></h1>
+          <p class="hero__role">Web Developer, Data Analyst | <mark>Aspiring Software Developer</mark></p>
+          <p class="hero__intro">I am an aspiring Software Developer with a strong interest in building functional,
+            responsive and user-friendly digital solutions. My technical foundation includes HTML, CSS, JavaScript,
+            jQuery, Bootstrap, PHP and MySQL.</p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--dark">View My Projects <span class="btn__icon"
+                aria-hidden="true">&rarr;</span></a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob" aria-hidden="true"></div>
+          <div class="hero__photo">
+            <!-- Replace with your photo: save it as assets/images/profile-placeholder.jpg -->
+            <img src="assets/images/maryam.jpeg" alt="Portrait of Ya Marie Ndow (placeholder)" width="420" height="420">
+          </div>
+          <a class="hire-badge" href="#contact" aria-label="Contact me">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+              </defs>
+              <text class="hire-badge__text">
+                <textPath href="#badge-circle" textLength="270" lengthAdjust="spacing">HIRE ME • HIRE ME • HIRE ME •
+                </textPath>
+              </text>
+            </svg>
+            <span class="hire-badge__arrow" aria-hidden="true">&nearr;</span>
+          </a>
+          <span class="chip chip--dark">Web Developer</span>
+          <span class="chip chip--accent">Data Analyst</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS BANNER ============ -->
+    <div class="banner">
+      <div class="marquee" id="marquee" role="region" aria-label="Skills and technologies">
+        <div class="marquee__track" id="marquee-track">
+          <ul class="marquee__set">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>Web Development</li>
+            <li>Data Analytics</li>
+          </ul>
+        </div>
+        <button class="marquee__toggle" id="marquee-toggle" type="button" aria-pressed="false"
+          aria-label="Pause scrolling skills banner" hidden>&#10074;&#10074;</button>
+      </div>
+    </div>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--soft" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2 id="projects-title" class="section__title">My <mark>Projects</mark></h2>
+        <div class="projects__grid">
+
+          <!-- To add a link later: replace the <span class="project__arrow"> with
+               <a class="project__arrow" href="YOUR-URL" target="_blank" rel="noopener" aria-label="View Project Name">&rarr;</a>
+               and delete the "link coming soon" line. -->
+          <article class="project">
+            <div class="project__shot">
+              <img src="assets/images/dashboard.png"
+                alt="Super Store Sales Dashboard showing sales charts and filters" width="1200" height="750"
+                loading="lazy">
+            </div>
+            <ul class="pills">
+              <li>Data Analytics</li>
+            </ul>
+            <p class="project__desc">A data analytics project focused on presenting and analysing superstore sales
+              information through an interactive dashboard.</p>
+            <div class="project__foot">
+              <h3>Super Store Sales Dashboard</h3>
+              <span class="project__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="project__note">Project link</p>
+          </article>
+
+          <article class="project">
+            <div class="project__shot">
+              <img src="assets/images/ec.avif"
+                alt="Buy and Sell in our Website for free" width="1200" height="750"
+                loading="lazy">
+            </div>
+            <ul class="pills">
+              <li>Web Development</li>
+            </ul>
+            <p class="project__desc">Developed an e-commerce website to demonstrate website development and online
+              shopping functionality.</p>
+            <div class="project__foot">
+              <h3>E-commerce Website</h3>
+              <span class="project__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="project__note">Project link</p>
+          </article>
+
+          <article class="project">
+            <div class="project__shot">
+              <img src="assets/images/game.png"
+                alt="finger game: a simple interactive browser game" width="1200" height="750"
+                loading="lazy">
+            </div>
+            <ul class="pills">
+              <li>JavaScript</li>
+            </ul>
+            <p class="project__desc">A simple interactive browser-based game designed to demonstrate JavaScript
+              programming and user interaction.</p>
+            <div class="project__foot">
+              <h3>Finger Guessing Game</h3>
+              <span class="project__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="project__note">Project link coming soon</p>
+          </article>
+
+          <article class="project">
+            <div class="project__shot">
+              <img src="assets/images/realestate.png"
+                alt="Real Estate" width="1200" height="750"
+                loading="lazy">
+            </div>
+            <ul class="pills">
+              <li>Database Development</li>
+            </ul>
+            <p class="project__desc">Designed and developed a database for a company, demonstrating practical database
+              development and data organisation.</p>
+            <div class="project__foot">
+              <h3>Company Database</h3>
+              <span class="project__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="project__note">Project link coming soon</p>
+          </article>
+
+          <article class="project">
+            <div class="project__shot">
+              <img src="assets/images/wollof.png"
+                alt="Super Store Sales Dashboard showing sales charts and filters" width="1200" height="750"
+                loading="lazy">
+            </div>
+            <ul class="pills">
+              <li>Educational Game</li>
+            </ul>
+            <p class="project__desc">An educational game designed to help users learn numbers in the Wolof language
+              through an interactive learning experience.</p>
+            <div class="project__foot">
+              <h3>Wolof Number Learning Game</h3>
+              <span class="project__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="project__note">Project link coming soon</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT (dark green) ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__visual">
+          <div class="about__circle" aria-hidden="true"></div>
+          <div class="about__photo">
+            <img src="assets/images/maryam.jpeg" alt="Ya Marie Ndow (placeholder)" width="420" height="420"
+              loading="lazy">
+          </div>
+          <span class="chip chip--accent chip--a">Software Development</span>
+          <span class="chip chip--accent chip--b">Data Analytics</span>
+        </div>
+        <div class="about__text">
+          <p class="eyebrow eyebrow--light">About Me</p>
+          <h2 id="about-title" class="section__title">Who Is <em>Ya Marie Ndow</em>?</h2>
+          <p>I am currently a Software Development and Data Analytics student at IIHT. I am passionate about technology,
+            problem-solving and continuous learning, with a particular interest in web development and software
+            engineering.</p>
+          <p>My goal is to develop practical digital solutions that address real-world challenges while continuously
+            expanding my technical knowledge and professional capabilities.</p>
+          <p>I value clean code, responsive design, usability and continuous improvement in the development process.</p>
+          <ul class="pills pills--outline">
+            <li>Clean code</li>
+            <li>Responsive design</li>
+            <li>Usability</li>
+            <li>Continuous improvement</li>
+          </ul>
+          <a href="#contact" class="btn btn--accent about__btn">Let&rsquo;s Connect <span
+              class="btn__icon btn__icon--dark" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & TECHNICAL BACKGROUND ============ -->
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--center">Education &amp; Technical Background</p>
+        <h2 id="background-title" class="section__title section__title--center">My <mark>Academic</mark> and Technical
+          Journey</h2>
+        <div class="background__grid">
+          <article class="bg-card">
+            <div class="bg-card__head">
+              <span class="bg-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M2 9l10-5 10 5-10 5z M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Education</h3>
+            </div>
+            <div class="bg-card__item">
+              <p class="bg-card__meta">Current student</p>
+              <p class="bg-card__title">Software Development and Data Analytics Student</p>
+              <p class="bg-card__sub">IIHT</p>
+            </div>
+          </article>
+
+          <article class="bg-card">
+            <div class="bg-card__head">
+              <span class="bg-card__icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Technical Background</h3>
+            </div>
+            <ul class="pills pills--grid">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>jQuery</li>
+              <li>Bootstrap</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Data Cleaning</li>
+              <li>Data Analytics</li>
+            </ul>
+            <p class="bg-card__sub">Professional skills: Communication and Problem Solving</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--soft" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__panel">
+          <div class="contact__info">
+            <p class="eyebrow eyebrow--light">Contact</p>
+            <h2 id="contact-title" class="section__title">Let&rsquo;s <em>Work Together</em></h2>
+            <p>I would love to hear from you. Whether you have an opportunity, a question or just want to connect, send
+              me a message.</p>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                    <path d="M4 21c0-4 4-6 8-6s8 2 8 6" fill="none" stroke="currentColor" stroke-width="2" />
+                  </svg></span>
+                <div><strong>Name</strong><span>Ya Marie Ndow</span></div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                    <path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linejoin="round" />
+                  </svg></span>
+                <div><strong>Email</strong><a href="mailto:yamariendow1@gmail.com">yamariendow1@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true"><b>in</b></span>
+                <div><strong>LinkedIn</strong>
+                  <!-- TODO: replace the href with your exact LinkedIn profile URL -->
+                  <a href="https://linkedin.com/in/ya-marie-ndow-a3513b247" target="_blank"
+                    rel="noopener">ya-marie-ndow-a3513b247</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                    <path d="M12 21s-6.5-5.7-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.3 12 21 12 21z" fill="none"
+                      stroke="currentColor" stroke-width="2" />
+                    <circle cx="12" cy="10.5" r="2.3" fill="currentColor" />
+                  </svg></span>
+                <div><strong>Location</strong><span>Banjul, The Gambia</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="field__error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="field__error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required>
+              <p class="field__error" id="subject-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <p class="field__error" id="message-error" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn--dark">Send Message <span class="btn__icon"
+                aria-hidden="true">&rarr;</span></button>
+            <p class="form__status" id="form-status" role="status"></p>
+            <p class="form__note">Note: this form checks your entries but does not send email yet. A backend or a form
+              service is required for real message delivery.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__name">Ya Marie Ndow</p>
+        <p>Web Developer | Aspiring Software Developer</p>
+        <p><a href="mailto:yamariendow1@gmail.com">yamariendow1@gmail.com</a></p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- TODO: replace with your LinkedIn URL -->
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__copy">&copy; <span id="year">2026</span> Ya Marie Ndow. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
